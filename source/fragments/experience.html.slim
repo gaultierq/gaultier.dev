@@ -1,26 +1,42 @@
 div.py-4.rounded
 
   section
-    h3.mb-4 Backend Developer
+    h3.mb-4 Technical Leadership & Backend
 
     div.rounded.card.relative
       div.z-10.relative
 
-        div
+        .pb-2
           h4
             = cute_link_to "https://teeptrak.net" do
               | Teeptrak
               d 09/2024 - now
-          p <t>ROR</t> backend on <t>K8s</t> via <t>Helm</t>, running on self-hosted bare-metal infrastructure
-          p - Improved performances, observability and reliability using self-hosted Prometheus, Grafana, Loki, Sentry
-          p - Optimized SQL queries on Tb Postgresql tables
+          span <b>CTO (hands-on)</b> <d>02/2026 - now</d>
+          p Technical lead of a manufacturing performance SaaS
+          p - Manage a team of <b>~15</b>, hired 3 engineers
+          p - Own the architecture, technical roadmap and production infrastructure
+          p - Cut the machine alarm computation cycle from <b>~40s to 5s</b> by spreading it across threads and pods
+          p - Reduced database load: KPI computation moved to a <t>postgres</t> read replica, scheduled jobs staggered
+
+          .mt-2
+            span <b>Backend Engineer</b> <d>09/2024 - 01/2026</d>
+            p <t>rails</t> backend on <t>K8s</t> via <t>Helm</t>, running on self-hosted bare-metal infrastructure
+            p - Improved performance, observability and reliability with self-hosted <t>Prometheus</t>, <t>Grafana</t>, <t>Loki</t> and <t>Sentry</t>
+            p - Optimized SQL queries on TB-scale <t>postgres</t> tables
 
         .py-2
           h4
-            = cute_link_to "https://myiledere.ovh" do
-              | My Ile-de-ré rentals
-              d 2024
-          p Developed a home booking system using <t>rails 7</t>, the <t>hotwire</t> suite (stimulus, turbo 8) and <t>tailwind</t>. Deployed on <t>render</t> w/ a CI on <t>circleci</t>. Tests w/ <t>rspec</t> and <t>capybara</t>, db <t>postgres</t> and <t>redis</t>
+            = cute_link_to "https://myiledere.rentals" do
+              | My Île de Ré rentals
+              d 2021 - now
+          span Side project, sole developer
+
+          p Designed, built and operate a vacation-rental marketplace: search by area and dates, host/guest messaging, listing import from other platforms
+          p <t>rails 8</t> <t>hotwire</t> <t>tailwind</t> <t>postgres</t> <t>sidekiq</t> <t>rspec</t> <t>circleci</t> <t>kamal</t>
+
+        .py-2
+          h4 Homehunt <d>2026</d>
+          p Side project. House-hunting app: forward a listing by email, an <t>LLM</t> extracts it into structured data, then it is geocoded and compared with local sale prices. <t>rails 8</t> <t>solid queue</t> <t>openai</t> <t>kamal</t>
 
         .py-2
           h4
@@ -28,49 +44,30 @@ div.py-4.rounded
               | Happypal
               d 2024
 
-          p Deployed a fully automated deployment pipelines for their <t>capacitor</t> apps, using <t>fastlane</t> and <t>gh actions</t>
+          p Automated <t>capacitor</t> app releases with <t>fastlane</t> and <t>gh actions</t>
 
         .py-2
           h4
             = cute_link_to "https://sush.app/" do
               | SUSH
               d 2023
-          p Investigated and fixed mis-configured S3 headers, saving a monthly $7k bill overdue
-        .py-2
-          h4
-            = cute_link_to "https://www.reg-technology.com/" do
-              | Reg Technology
-              d 2021
-          p Migrated a <t>rails</t> app from <t>heroku</t> to <t>ovh</t>; bug fixing and maintenance
-        .py-2
-          h4
-            = cute_link_to "https://groww.fr/" do
-              | Groww
-              d 2021
-          p Brought facebook and google authentication w/ oauth2 to a <t>node.js</t> app
+          p Investigated and fixed misconfigured S3 headers, saving $7k per month
         .py-2
           h4
             = cute_link_to "https://www.youtube.com/watch?v=PkkYJG7rgHE" do
               | Hotel Mobility
               d 2020
 
-          p Led the team to build a full solution for an electric scooter rental system comprised of a <t>rails</t> API + <t>node</t> server embed on rPi. API and back-office build w/ <t>rails</t>. Payment flows with <t>stripe</t>. Deployed on <t>gcp</t> using <t>docker</t>, <t>ansible</t> & <t>gh actions</t>
+          p <u>Led the team</u> building a full solution for an electric scooter rental system: <t>rails</t> API + <t>node</t> server embedded on a Raspberry Pi. API and back-office built w/ <t>rails</t>. Payment flows with <t>stripe</t>. Deployed on <t>gcp</t> using <t>docker</t>, <t>ansible</t> & <t>gh actions</t>
 
-        .py-2
-          h4 Clicknfid <d>2020</d>
-          p Built a chat bot with <t>node.js</t>,  <t>graphql</t> & <t>prisma</t>
-
-    div.card.mt-2
+    div.card
       .py-2
         div
           h4
             = cute_link_to "https://www.pearltrees.com/" do
               | Pearltrees
               d 2013 - 2016
-          span CDI (Paris)
-
-          p Delivered standard features on a <t>apache tomcat</t> servlet; db in <t>mysql</t> <t>cassandra</t>
-          p Maintained a custom multi-threaded background jobs queuing system built in <t>java</t>. Contributed to a high volume web-scraping system
+          p Maintained a custom multi-threaded background jobs queuing system built in <t>java</t>. Contributed to a high-volume web-scraping system. Data in <t>mysql</t> and <t>cassandra</t>
 
 
   section.mt-4.card
@@ -81,14 +78,7 @@ div.py-4.rounded
         = cute_link_to 'https://jump-technology.com/en' do
           | JUMP
           d 2021 - 2023
-      p <u>Led the front-end team</u> to mitigate their slow app by untangling their components. Initiated a migration to <t>typescript</t> and <t>rtk</t>. Delivered team weekly training sessions to the team.
-
-    .py-2
-      h4
-        = cute_link_to 'https://www.plb.fr/' do
-          | PLB
-          d 2020
-      p Provided 1 week <t>react.js</t> training programs to groups of professionals
+      p <u>Led the front-end team</u> to speed up a slow app by untangling its components. Initiated a migration to <t>typescript</t> and <t>rtk</t>. Ran weekly training sessions for the team.
 
     .py-2
       h4
@@ -108,14 +98,4 @@ div.py-4.rounded
         | <u>Led the mobile team</u> in developing a full-featured <t>react-native</t> app from inception to deployment on app stores - deeplinking - notifications - offline support - OTA updates with <t>codepush</t>- test coverage with <t>detox</t> - normalized data store with <t>json-api</t>
 
       p
-        i similar projects: Goodshopping <d>2017-2019</d>
-
-    .py-2
-      h4
-        = cute_link_to "https://play.google.com/store/apps/details?id=com.babysittor&hl=fr" do
-          | Babysittor
-          d 2016
-
-      p
-        | Built & published a <span class="text-gray-800 text-xs">4,6★</span> <t>android</t> app from scratch (profile funnel, payment, notifications, etc.)
-
+        i similar projects: Goodshopping <d>2017-2019</d>, Babysittor (4.6★ Android app) <d>2016</d>
