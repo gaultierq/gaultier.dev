@@ -1420,10 +1420,6 @@ h4 {
   margin-bottom: calc(0.5rem * var(--tw-space-y-reverse));
 }
 
-.overflow-x-hidden {
-  overflow-x: hidden;
-}
-
 .whitespace-nowrap {
   white-space: nowrap;
 }
@@ -1489,6 +1485,10 @@ h4 {
   padding-bottom: 1rem;
 }
 
+.pb-2 {
+  padding-bottom: 0.5rem;
+}
+
 .font-serif {
   font-family: "Crimson Text", serif;
 }
@@ -1507,10 +1507,6 @@ h4 {
 
 .text-sm {
   font-size: 0.7rem;
-}
-
-.text-xs {
-  font-size: 0.6rem;
 }
 
 .font-semibold {
@@ -2161,6 +2157,10 @@ body {
 }
 
 @media screen {
+  .screen\:overflow-x-hidden {
+    overflow-x: hidden;
+  }
+
   .screen\:p-4 {
     padding: 1rem;
   }
